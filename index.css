@@ -1,0 +1,190 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+.topbar{
+background:#0a2a66;
+color:white;
+display:flex;
+justify-content:space-between;
+padding:10px 40px;
+font-size:14px;
+}
+
+.topbar a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+}
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 60px;
+background:white;
+box-shadow:0 2px 8px rgba(0,0,0,0.1);
+position:sticky;
+top:0;
+z-index:999;
+}
+
+.logo{
+font-size:28px;
+font-weight:700;
+color:#0a2a66;
+}
+
+.navbar nav a{
+margin-left:25px;
+text-decoration:none;
+color:#333;
+font-weight:500;
+}
+
+.navbar nav a:hover{
+color:#0a2a66;
+}
+
+.hero{
+height:85vh;
+background:url("pic1.jpg") center/cover no-repeat;
+display:flex;
+align-items:center;
+padding-left:80px;
+color:white;
+}
+
+.hero h1{
+font-size:60px;
+}
+
+.hero p{
+margin:20px 0;
+font-size:20px;
+}
+
+.hero button{
+background:#0a2a66;
+color:white;
+padding:14px 28px;
+border:none;
+cursor:pointer;
+}
+
+/* ABOUT */
+
+.about{
+text-align:center;
+padding:80px 20px;
+}
+
+.about h2{
+font-size:40px;
+margin-bottom:20px;
+color:#0a2a66;
+}
+
+/* SERVICES */
+
+.services{
+padding:80px;
+background:#f4f6fb;
+text-align:center;
+}
+
+.service-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+margin-top:40px;
+}
+
+.card{
+background:white;
+padding:40px;
+border-radius:10px;
+box-shadow:0 4px 12px rgba(0,0,0,0.08);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+/* INDUSTRIES */
+
+.industries{
+padding:80px;
+text-align:center;
+}
+
+.industry-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+margin-top:40px;
+}
+
+.industry{
+background:#0a2a66;
+color:white;
+padding:25px;
+font-weight:500;
+}
+
+/* INSIGHTS */
+
+.insights{
+background:#f4f6fb;
+padding:80px;
+text-align:center;
+}
+
+.insight-cards{
+display:flex;
+gap:30px;
+justify-content:center;
+flex-wrap:wrap;
+margin-top:40px;
+}
+
+.insight{
+width:300px;
+background:white;
+box-shadow:0 4px 12px rgba(0,0,0,0.1);
+}
+
+.insight img{
+width:100%;
+height:200px;
+object-fit:cover;
+}
+
+/* FOOTER */
+
+footer{
+background:#111;
+color:white;
+padding:60px;
+}
+
+.footer-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:40px;
+margin-bottom:40px;
+}
+
+footer p{
+color:#bbb;
+margin:8px 0;
+}
+
+.copyright{
+text-align:center;
+color:#888;
+}
